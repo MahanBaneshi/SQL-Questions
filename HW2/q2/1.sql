@@ -1,0 +1,6 @@
+SELECT 
+    a.ACCOUNT_NO,
+    COUNT(a.ACCOUNT_NO) AS transaction_count
+FROM accounts AS a
+GROUP BY a.ACCOUNT_NO
+ORDER BY COUNT(a.ACCOUNT_NO) DESC;
