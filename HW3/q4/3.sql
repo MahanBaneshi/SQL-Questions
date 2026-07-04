@@ -1,0 +1,12 @@
+ALTER TABLE Player
+ADD CONSTRAINT fk_player_team
+FOREIGN KEY (team)
+REFERENCES Team(name)
+ON DELETE CASCADE;
+
+CREATE TABLE Chapter (
+    ChapterID INT PRIMARY KEY,
+    Title VARCHAR(100),
+    BookID INT NOT NULL,
+    FOREIGN KEY (BookID) REFERENCES Book(BookID)
+);
